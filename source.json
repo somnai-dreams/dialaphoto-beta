@@ -1,0 +1,34 @@
+{
+  "name": "DialAPhoto Beta",
+  "identifier": "com.dialaphoto.source",
+  "iconURL": "https://raw.githubusercontent.com/somnai-dreams/dialaphoto-beta/main/icon.png",
+  "apps": [
+    {
+      "name": "DialAPhoto",
+      "bundleIdentifier": "com.dialaphoto.DialAPhoto",
+      "developerName": "Max Ingham",
+      "subtitle": "Manual camera with film looks",
+      "localizedDescription": "Beta build 53.",
+      "iconURL": "https://raw.githubusercontent.com/somnai-dreams/dialaphoto-beta/main/icon.png",
+      "tintColor": "1c2430",
+      "category": "photography",
+      "screenshotURLs": [],
+      "version": "1.0",
+      "versionDate": "2026-06-10",
+      "versionDescription": "Beta build 53.",
+      "downloadURL": "https://github.com/somnai-dreams/dialaphoto-beta/releases/latest/download/DialAPhoto.ipa",
+      "size": 820782,
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "53",
+          "date": "2026-06-10",
+          "localizedDescription": "Beta build 53.",
+          "downloadURL": "https://github.com/somnai-dreams/dialaphoto-beta/releases/latest/download/DialAPhoto.ipa",
+          "size": 820782,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ]
+}
